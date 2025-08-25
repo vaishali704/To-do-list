@@ -1,0 +1,24 @@
+body{
+    text-align: center;
+    background-color: aqua;
+}
+input[type="text"]{
+    margin: 10px auto;
+    padding: 20px;
+    color: white;
+    background-color: rgba(36, 36, 230, 0.685);
+    font-weight: bold;
+    border:4px solid black;
+    border-radius: 10px;
+}
+input[type="text"]::placeholder{
+ color: white;
+}
+button:hover{
+    background-color: rgb(113, 240, 113);
+    margin: 10px auto;
+    padding: 10px 20px;
+    font-weight: bold;
+    border: 4px solid black;
+    border-radius:10px;
+}
